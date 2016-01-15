@@ -1,0 +1,2 @@
+Here is a link to create a pull request on a subset of commit:
+[Making a git-pull-request for specific commits](http://blog.asquareb.com/blog/2014/06/19/making-a-git-pull-request-for-specific-commits/)
